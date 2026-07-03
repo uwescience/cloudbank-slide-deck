@@ -1,0 +1,180 @@
+<section data-slide="09-story"
+         aria-label="Slide 9: A Story From Down the Hall"
+         class="slide">
+
+  <div class="accent-bar-top"></div>
+
+  <div class="slide-inner">
+    <header class="slide-header">
+      <p class="eyebrow">From UW Allen School</p>
+      <h1 class="headline">PARTNER — rewriting peer support with RL</h1>
+    </header>
+
+    <div class="story-grid">
+      <div class="story-left">
+        <div class="story-block">
+          <p class="story-label">The project</p>
+          <p class="story-text">A deep reinforcement learning agent that rewrites low-empathy peer-support posts into more empathic versions — trained on data from TalkLife, an online mental health community</p>
+        </div>
+        <div class="story-block">
+          <p class="story-label">Why cloud was necessary</p>
+          <p class="story-text">Hyperparameter grid search across multiple GPU types was <em>"infeasible on a local machine"</em> — CloudBank-provisioned Azure GPU resources made it tractable</p>
+        </div>
+      </div>
+
+      <div class="story-right">
+        <p class="maps-label">Maps directly to SICSS-UW curriculum</p>
+        <div class="tags-grid">
+          <span class="tag">Reinforcement learning</span>
+          <span class="tag">NLP</span>
+          <span class="tag">Online communities</span>
+          <span class="tag">AI ethics &amp; social good</span>
+        </div>
+        <div class="breadth-note">
+          <p class="breadth-label">Cloud isn't only for ML-heavy work</p>
+          <p class="breadth-text">Political scientists run congressional tweet analysis at scale · COVID-19 misinformation streams that overwhelmed local servers moved to cloud overnight</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <style>
+    section[data-slide="09-story"] {
+      background: var(--uw-husky-purple);
+      flex-direction: column;
+      align-items: stretch;
+      justify-content: stretch;
+    }
+
+    section[data-slide="09-story"] .slide-inner {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      padding: var(--space-7) var(--space-12) var(--space-7);
+      gap: var(--space-5);
+    }
+
+    section[data-slide="09-story"] .slide-header {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-1);
+    }
+
+    section[data-slide="09-story"] .eyebrow {
+      font-family: var(--font-display-wide);
+      font-weight: 400;
+      font-size: 24px;
+      letter-spacing: 0.10em;
+      text-transform: uppercase;
+      color: var(--uw-spirit-gold);
+    }
+
+    section[data-slide="09-story"] .headline {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 38px;
+      line-height: 1.1;
+      color: var(--uw-white);
+      letter-spacing: -0.01em;
+    }
+
+    section[data-slide="09-story"] .story-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--space-8);
+      flex: 1;
+    }
+
+    section[data-slide="09-story"] .story-left {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-4);
+      border-right: 1px solid rgba(255,199,0,0.2);
+      padding-right: var(--space-8);
+    }
+
+    section[data-slide="09-story"] .story-block {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-2);
+    }
+
+    section[data-slide="09-story"] .story-label {
+      font-family: var(--font-display-wide);
+      font-weight: 600;
+      font-size: 24px;
+      color: var(--uw-spirit-gold);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    section[data-slide="09-story"] .story-text {
+      font-family: var(--font-body);
+      font-weight: 300;
+      font-size: 24px;
+      color: var(--uw-white);
+      line-height: 1.5;
+    }
+
+    section[data-slide="09-story"] .story-text em {
+      color: var(--uw-accent-lavender);
+      font-style: italic;
+    }
+
+    section[data-slide="09-story"] .story-right {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-4);
+    }
+
+    section[data-slide="09-story"] .maps-label {
+      font-family: var(--font-display-wide);
+      font-weight: 600;
+      font-size: 24px;
+      color: var(--uw-spirit-gold);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    section[data-slide="09-story"] .tags-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-2);
+    }
+
+    section[data-slide="09-story"] .tag {
+      font-family: var(--font-display);
+      font-weight: 500;
+      font-size: 24px;
+      color: var(--uw-husky-purple);
+      background: var(--uw-accent-teal);
+      padding: 6px var(--space-3);
+      border-radius: var(--radius-md);
+      white-space: nowrap;
+    }
+
+    section[data-slide="09-story"] .breadth-note {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-2);
+      margin-top: auto;
+      padding-top: var(--space-3);
+      border-top: 1px solid rgba(255,199,0,0.2);
+    }
+
+    section[data-slide="09-story"] .breadth-label {
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: 24px;
+      color: var(--uw-white);
+    }
+
+    section[data-slide="09-story"] .breadth-text {
+      font-family: var(--font-body);
+      font-weight: 300;
+      font-size: 24px;
+      color: var(--uw-accent-lavender);
+      line-height: 1.45;
+    }
+  </style>
+</section>
