@@ -1,0 +1,244 @@
+<section data-slide="05-two-pathways"
+         aria-label="Slide 5: Two Pathways Into CloudBank"
+         class="slide">
+
+  <div class="accent-bar-top"></div>
+
+  <div class="slide-inner">
+    <header class="slide-header">
+      <p class="eyebrow">Getting access</p>
+      <h1 class="headline">Access cloud resources through CloudBank — two funding routes</h1>
+    </header>
+
+    <div class="convergence-zone" aria-label="CloudBank portal branches into two pathways">
+      <div class="portal-box">
+        <p class="portal-label">CloudBank Portal</p>
+        <p class="portal-sub">Same onboarding, support team, and billing help.</p>
+      </div>
+
+      <svg class="convergence-arrows" viewBox="0 0 800 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <line x1="400" y1="0" x2="160" y2="70" stroke="var(--cb-accent-teal)" stroke-width="2.5" stroke-linecap="round"/>
+        <line x1="400" y1="0" x2="640" y2="70" stroke="var(--cb-accent-amber)" stroke-width="2.5" stroke-linecap="round"/>
+      </svg>
+    </div>
+
+    <div class="pathways">
+
+      <div class="pathway pathway-nairr">
+        <div class="pathway-label">
+          <span class="pathway-tag nairr-tag">NAIRR Pilot</span>
+          <p class="pathway-trigger">AI research, or research that uses AI</p>
+        </div>
+        <ul class="pathway-details" aria-label="NAIRR pathway details">
+          <li>Free cloud credits on AWS, Azure, and Google Cloud</li>
+          <li>Pre-trained models, AI-ready datasets, and sandboxes</li>
+          <li>12-month projects · results must be open and publishable</li>
+        </ul>
+        <p class="pathway-url">nairrpilot.org</p>
+      </div>
+
+      <div class="pathway-divider" aria-hidden="true">
+        <span class="or-label">or</span>
+      </div>
+
+      <div class="pathway pathway-access">
+        <div class="pathway-label">
+          <span class="pathway-tag access-tag">ACCESS</span>
+          <p class="pathway-trigger">Broader computational research, or work spanning multiple resource types</p>
+        </div>
+        <ul class="pathway-details" aria-label="ACCESS pathway details">
+          <li>ACCESS Credits exchangeable for CloudBank cloud dollars or national High-Performance Computing time</li>
+          <li>Covers a wide range of research computing needs beyond AI</li>
+        </ul>
+        <p class="pathway-url">allocations.access-ci.org</p>
+      </div>
+
+    </div>
+  </div>
+
+  <style>
+    section[data-slide="05-two-pathways"] {
+      background: var(--cb-white);
+      flex-direction: column;
+      align-items: stretch;
+      justify-content: stretch;
+    }
+
+    section[data-slide="05-two-pathways"] .accent-bar-top {
+      background: var(--cb-signal-blue);
+    }
+
+    section[data-slide="05-two-pathways"] .slide-inner {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      padding: var(--space-6) var(--space-12) var(--space-6);
+      gap: var(--space-4);
+    }
+
+    section[data-slide="05-two-pathways"] .slide-header {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-1);
+    }
+
+    section[data-slide="05-two-pathways"] .eyebrow {
+      font-family: var(--font-display);
+      font-weight: var(--weight-semi);
+      font-size: clamp(1.5rem, 1.6vw, 1.5rem);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--cb-signal-blue);
+    }
+
+    section[data-slide="05-two-pathways"] .headline {
+      font-family: var(--font-display);
+      font-weight: var(--weight-bold);
+      font-size: clamp(1.5rem, 2.2vw, 2rem);
+      line-height: 1.15;
+      color: var(--cb-deep-navy);
+      letter-spacing: -0.01em;
+    }
+
+    section[data-slide="05-two-pathways"] .pathways {
+      display: grid;
+      grid-template-columns: 1fr 48px 1fr;
+      gap: 0;
+      align-items: stretch;
+    }
+
+    section[data-slide="05-two-pathways"] .pathway {
+      border-radius: var(--radius-lg);
+      padding: var(--space-4) var(--space-5);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-2);
+    }
+
+    section[data-slide="05-two-pathways"] .pathway-nairr {
+      background: var(--cb-paper-warm);
+      border-top: 4px solid var(--cb-accent-teal);
+    }
+
+    section[data-slide="05-two-pathways"] .pathway-access {
+      background: var(--cb-fog);
+      border-top: 4px solid var(--cb-accent-amber);
+    }
+
+    section[data-slide="05-two-pathways"] .pathway-tag {
+      font-family: var(--font-display);
+      font-weight: var(--weight-bold);
+      font-size: clamp(1.5rem, 1.6vw, 1.5rem);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: var(--radius-sm);
+    }
+
+    section[data-slide="05-two-pathways"] .nairr-tag {
+      background: var(--cb-accent-teal);
+      color: var(--cb-deep-navy);
+    }
+
+    section[data-slide="05-two-pathways"] .access-tag {
+      background: var(--cb-accent-amber);
+      color: var(--cb-deep-navy);
+    }
+
+    section[data-slide="05-two-pathways"] .pathway-trigger {
+      font-family: var(--font-display);
+      font-weight: var(--weight-semi);
+      font-size: clamp(1.5rem, 1.7vw, 1.5rem);
+      color: var(--cb-deep-navy);
+      line-height: 1.3;
+    }
+
+    section[data-slide="05-two-pathways"] .pathway-details {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-2);
+      flex: 1;
+    }
+
+    section[data-slide="05-two-pathways"] .pathway-details li {
+      font-family: var(--font-body);
+      font-weight: var(--weight-normal);
+      font-size: clamp(1.5rem, 1.6vw, 1.5rem);
+      color: var(--cb-ink);
+      line-height: 1.35;
+      padding-left: var(--space-3);
+      border-left: 2px solid rgba(27,44,80,0.2);
+    }
+
+    section[data-slide="05-two-pathways"] .pathway-details li em {
+      font-style: normal;
+      font-weight: var(--weight-semi);
+      color: var(--cb-deep-navy);
+    }
+
+    section[data-slide="05-two-pathways"] .pathway-url {
+      font-family: var(--font-display);
+      font-weight: var(--weight-semi);
+      font-size: clamp(1.5rem, 1.6vw, 1.5rem);
+      color: var(--cb-signal-blue);
+      margin-top: auto;
+    }
+
+    section[data-slide="05-two-pathways"] .pathway-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    section[data-slide="05-two-pathways"] .or-label {
+      font-family: var(--font-display);
+      font-weight: var(--weight-light);
+      font-size: clamp(1.5rem, 1.6vw, 1.5rem);
+      color: var(--cb-gray-50);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+
+    section[data-slide="05-two-pathways"] .convergence-zone {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0;
+    }
+
+    section[data-slide="05-two-pathways"] .convergence-arrows {
+      width: 100%;
+      height: 80px;
+      display: block;
+    }
+
+    section[data-slide="05-two-pathways"] .portal-box {
+      background: var(--cb-deep-navy);
+      border-radius: var(--radius-lg);
+      padding: var(--space-3) var(--space-8);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      min-width: 420px;
+    }
+
+    section[data-slide="05-two-pathways"] .portal-label {
+      font-family: var(--font-display);
+      font-weight: var(--weight-bold);
+      font-size: clamp(1.5rem, 1.8vw, 1.625rem);
+      color: var(--cb-white);
+      letter-spacing: 0.04em;
+    }
+
+    section[data-slide="05-two-pathways"] .portal-sub {
+      font-family: var(--font-body);
+      font-weight: var(--weight-light);
+      font-size: clamp(1rem, 1.2vw, 1.125rem);
+      color: var(--cb-mist);
+      text-align: center;
+    }
+  </style>
+</section>

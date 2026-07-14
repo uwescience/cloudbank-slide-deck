@@ -1,46 +1,65 @@
 <section data-slide="09-story"
-         aria-label="Slide 9: A Story From Down the Hall"
+         aria-label="Slide 9: A Success Story From UW Earth and Space Sciences"
          class="slide">
 
   <div class="accent-bar-top"></div>
 
   <div class="slide-inner">
     <header class="slide-header">
-      <p class="eyebrow">From UW Allen School</p>
-      <h1 class="headline">PARTNER — rewriting peer support with RL</h1>
+      <p class="eyebrow">From UW Earth &amp; Space Sciences</p>
+      <h1 class="headline">Automated earthquake detection at cloud scale</h1>
     </header>
 
     <div class="story-grid">
+
       <div class="story-left">
         <div class="story-block">
           <p class="story-label">The project</p>
-          <p class="story-text">A deep reinforcement learning agent that rewrites low-empathy peer-support posts into more empathic versions — trained on data from TalkLife, an online mental health community</p>
+          <p class="story-text">Denolle, Henderson, Krauss, and Ni built a cloud pipeline for automated earthquake detection — combining template matching and PhaseNet, a deep neural network for seismic phase picking</p>
         </div>
         <div class="story-block">
-          <p class="story-label">Why cloud was necessary</p>
-          <p class="story-text">Hyperparameter grid search across multiple GPU types was <em>"infeasible on a local machine"</em> — CloudBank-provisioned Azure GPU resources made it tractable</p>
+          <p class="story-label">The cloud pattern</p>
+          <p class="story-text"><strong>Azure Container Instances</strong> for compute · <strong>Azure Files</strong> for mountable data · <strong>Azure Batch</strong> to scale across a VM pool — one day of data per VM, parallelized overnight</p>
+        </div>
+        <div class="story-block story-block-quote">
+          <p class="story-text story-quote">"The learning curve to configure a set of Azure resources… proved significant… difficult for an individual researcher to navigate."</p>
+          <p class="story-attribution">— the team, honestly — exactly the friction CloudBank exists to shorten</p>
         </div>
       </div>
 
       <div class="story-right">
-        <p class="maps-label">Maps directly to SICSS-UW curriculum</p>
-        <div class="tags-grid">
-          <span class="tag">Reinforcement learning</span>
-          <span class="tag">NLP</span>
-          <span class="tag">Online communities</span>
-          <span class="tag">AI ethics &amp; social good</span>
+        <div class="story-block">
+          <p class="story-label">Why cloud was necessary</p>
+          <p class="story-text">On-demand access to machines that <em>"exceed the capabilities of our lab servers, which can get crowded at times"</em></p>
         </div>
-        <div class="breadth-note">
-          <p class="breadth-label">Cloud isn't only for ML-heavy work</p>
-          <p class="breadth-text">Political scientists run congressional tweet analysis at scale · COVID-19 misinformation streams that overwhelmed local servers moved to cloud overnight</p>
+
+        <div class="story-block">
+          <p class="story-label">Origin</p>
+          <p class="story-text">UW eScience Winter 2022 Incubator — the same institute hosting this week. Scott Henderson is part of the AI in Practice organizing team.</p>
+        </div>
+
+        <div class="story-block">
+          <p class="story-label">Public artifacts</p>
+          <div class="repo-list">
+            <span class="repo-tag">Denolle-Lab/azure</span>
+            <span class="repo-caption">Terraform</span>
+            <span class="repo-tag">Denolle-Lab/seismicloud</span>
+            <span class="repo-caption">Pipeline</span>
+          </div>
+        </div>
+
+        <div class="note-block">
+          <p class="note-label">Day 3 connection</p>
+          <p class="story-text">Azure Container Instances + Batch is the same cloud-agnostic pattern the SkyPilot tutorial will teach on Day 3</p>
         </div>
       </div>
+
     </div>
   </div>
 
   <style>
     section[data-slide="09-story"] {
-      background: var(--uw-husky-purple);
+      background: var(--cb-deep-navy);
       flex-direction: column;
       align-items: stretch;
       justify-content: stretch;
@@ -50,8 +69,8 @@
       flex: 1;
       display: flex;
       flex-direction: column;
-      padding: var(--space-7) var(--space-12) var(--space-7);
-      gap: var(--space-5);
+      padding: var(--space-6) var(--space-12) var(--space-6);
+      gap: var(--space-4);
     }
 
     section[data-slide="09-story"] .slide-header {
@@ -61,20 +80,20 @@
     }
 
     section[data-slide="09-story"] .eyebrow {
-      font-family: var(--font-display-wide);
-      font-weight: 400;
+      font-family: var(--font-display);
+      font-weight: 600;
       font-size: 24px;
       letter-spacing: 0.10em;
       text-transform: uppercase;
-      color: var(--uw-spirit-gold);
+      color: var(--cb-accent-amber);
     }
 
     section[data-slide="09-story"] .headline {
       font-family: var(--font-display);
-      font-weight: 700;
+      font-weight: 800;
       font-size: 38px;
       line-height: 1.1;
-      color: var(--uw-white);
+      color: var(--cb-white);
       letter-spacing: -0.01em;
     }
 
@@ -88,22 +107,34 @@
     section[data-slide="09-story"] .story-left {
       display: flex;
       flex-direction: column;
-      gap: var(--space-4);
-      border-right: 1px solid rgba(255,199,0,0.2);
+      gap: var(--space-3);
+      border-right: 1px solid rgba(232,161,60,0.2);
       padding-right: var(--space-8);
+    }
+
+    section[data-slide="09-story"] .story-right {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-3);
     }
 
     section[data-slide="09-story"] .story-block {
       display: flex;
       flex-direction: column;
-      gap: var(--space-2);
+      gap: 6px;
+    }
+
+    section[data-slide="09-story"] .story-block-quote {
+      margin-top: auto;
+      padding-top: var(--space-3);
+      border-top: 1px solid rgba(232,161,60,0.2);
     }
 
     section[data-slide="09-story"] .story-label {
-      font-family: var(--font-display-wide);
+      font-family: var(--font-display);
       font-weight: 600;
       font-size: 24px;
-      color: var(--uw-spirit-gold);
+      color: var(--cb-accent-amber);
       letter-spacing: 0.06em;
       text-transform: uppercase;
     }
@@ -112,69 +143,73 @@
       font-family: var(--font-body);
       font-weight: 300;
       font-size: 24px;
-      color: var(--uw-white);
-      line-height: 1.5;
+      color: var(--cb-white);
+      line-height: 1.45;
+    }
+
+    section[data-slide="09-story"] .story-text strong {
+      font-weight: 600;
+      color: var(--cb-accent-teal);
     }
 
     section[data-slide="09-story"] .story-text em {
-      color: var(--uw-accent-lavender);
+      color: var(--cb-mist);
       font-style: italic;
     }
 
-    section[data-slide="09-story"] .story-right {
-      display: flex;
-      flex-direction: column;
-      gap: var(--space-4);
+    section[data-slide="09-story"] .story-quote {
+      font-style: italic;
+      color: var(--cb-mist);
     }
 
-    section[data-slide="09-story"] .maps-label {
-      font-family: var(--font-display-wide);
+    section[data-slide="09-story"] .story-attribution {
+      font-family: var(--font-body);
+      font-weight: 300;
+      font-size: 24px;
+      color: var(--cb-gray-50);
+      line-height: 1.3;
+    }
+
+    section[data-slide="09-story"] .note-block {
+      margin-top: auto;
+      padding-top: var(--space-3);
+      border-top: 1px solid rgba(42,210,201,0.25);
+    }
+
+    section[data-slide="09-story"] .note-label {
+      font-family: var(--font-display);
       font-weight: 600;
       font-size: 24px;
-      color: var(--uw-spirit-gold);
+      color: var(--cb-accent-teal);
       letter-spacing: 0.06em;
       text-transform: uppercase;
+      margin-bottom: 6px;
     }
 
-    section[data-slide="09-story"] .tags-grid {
+    section[data-slide="09-story"] .repo-list {
       display: flex;
       flex-wrap: wrap;
       gap: var(--space-2);
+      align-items: center;
     }
 
-    section[data-slide="09-story"] .tag {
+    section[data-slide="09-story"] .repo-tag {
       font-family: var(--font-display);
-      font-weight: 500;
+      font-weight: 600;
       font-size: 24px;
-      color: var(--uw-husky-purple);
-      background: var(--uw-accent-teal);
-      padding: 6px var(--space-3);
+      color: var(--cb-deep-navy);
+      background: var(--cb-accent-teal);
+      padding: 4px var(--space-2);
       border-radius: var(--radius-md);
       white-space: nowrap;
     }
 
-    section[data-slide="09-story"] .breadth-note {
-      display: flex;
-      flex-direction: column;
-      gap: var(--space-2);
-      margin-top: auto;
-      padding-top: var(--space-3);
-      border-top: 1px solid rgba(255,199,0,0.2);
-    }
-
-    section[data-slide="09-story"] .breadth-label {
-      font-family: var(--font-display);
-      font-weight: 600;
-      font-size: 24px;
-      color: var(--uw-white);
-    }
-
-    section[data-slide="09-story"] .breadth-text {
+    section[data-slide="09-story"] .repo-caption {
       font-family: var(--font-body);
       font-weight: 300;
       font-size: 24px;
-      color: var(--uw-accent-lavender);
-      line-height: 1.45;
+      color: var(--cb-gray-50);
+      margin-right: var(--space-2);
     }
   </style>
 </section>

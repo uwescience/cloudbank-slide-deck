@@ -99,12 +99,14 @@ A few operational features that matter more than they sound like they might:
 - **Regulated data support** exists but with important caveats — sensitive data (HIPAA, PII, export-controlled) generally cannot live on the CloudBank portal itself, though it may be usable in your own cloud provider account if your specific NSF award and institutional policies permit. Ask before you provision: help@cloudbank.org. Compliance is the PI's responsibility.
 
 ## 09-story
-This is the concrete success story. Ashish Sharma at the UW Allen School — home-team advantage, and the work maps directly onto the SICSS-UW curriculum:
-- **The project:** PARTNER, a deep reinforcement learning agent that rewrites low-empathy peer-support posts into more empathic versions, trained and evaluated on data from TalkLife, an online mental health support community
-- **The methods:** a RoBERTa bi-encoder for empathy detection, RL for the rewriting policy, and hyperparameter grid search across multiple GPU types
-- **Why cloud:** the team explicitly noted that the grid search across GPU configurations was "infeasible on a local machine" — CloudBank-provisioned Azure GPU resources made it tractable
-- **Why this maps to your work:** RL (SICSS module), NLP (SICSS module), studying online communities with AI tools (SICSS module), AI ethics and social good (SICSS module) — all in one project
-- **Brief nod to breadth:** for political-science-flavored work, Clemson's SMRF framework analyzes Members of Congress tweets at scale on IBM Cloud, and Michael Alvarez's Caltech team used CloudBank to collect COVID-19 misinformation streaming data that had overwhelmed their local servers. Cloud is not just for ML-heavy projects.
+This is the concrete success story. A UW Earth and Space Sciences team, including Scott Henderson from the AI in Practice organizing team — home turf, home team.
+- **The project:** Marine Denolle, Scott Henderson, Zoe Krauss, and Yiyu Ni built a cloud-based pipeline for automated earthquake detection using both template matching and PhaseNet, a deep neural network for seismic phase picking (Zhu & Beroza, 2019)
+- **The methods:** neural-network inference on seismic time series, parallelized one day of data at a time across a pool of VMs, all containerized with Docker and built via GitHub Actions
+- **The cloud pattern:** Azure Container Instances for the compute, Azure Files for mountable data, Azure Batch to scale across a VM pool — the exact same pattern the SkyPilot tutorial on Day 3 will teach in a cloud-agnostic form
+- **Why cloud:** on-demand access to machines that "exceed the capabilities of our lab servers, which can get crowded at times" — a familiar pain point in any lab
+- **Origin story:** this began as a UW eScience Winter 2022 Incubator project — the same institute hosting this week
+- **The honest quote to read aloud:** the team notes that "the learning curve to configure a set of Azure resources… proved significant… difficult for an individual researcher to navigate." That's exactly the friction CloudBank exists to shorten
+- **Artifacts to show:** GitHub repos are public — Denolle-Lab/azure (Terraform) and Denolle-Lab/seismicloud (pipeline)
 
 ## 10-learning-and-support
 For this audience — many of whom have limited computational-methods experience by SICSS-UW's own description — support matters as much as compute. Combined and promoted from what were originally two slides.

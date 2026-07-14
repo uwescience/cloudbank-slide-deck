@@ -1,0 +1,194 @@
+<section data-slide="09-thank-you"
+         aria-label="Slide 9: Thank You — Contact and Call to Action"
+         class="slide">
+
+  <div class="accent-bar-top"></div>
+
+  <img src="../../general_assets/images/CloudBank2 logo.png" alt="CloudBank 2" class="cb2-logo">
+
+  <div class="slide-inner">
+
+    <header class="slide-header">
+      <p class="eyebrow">University of Washington · eScience Institute</p>
+      <h1 class="closing-line">Resources and Contacts</h1>
+      <div class="amber-rule"></div>
+    </header>
+
+    <div class="resources-grid">
+
+      <div class="contacts-col">
+        <div class="contact-block">
+          <p class="contact-label">Help desk</p>
+          <p class="contact-value">help@cloudbank.org</p>
+        </div>
+        <div class="contact-block">
+          <p class="contact-label">Cloud credits</p>
+          <p class="contact-value">cloudbank.org</p>
+        </div>
+        <div class="contact-block">
+          <p class="contact-label">AI research credits</p>
+          <p class="contact-value">nairrpilot.org</p>
+        </div>
+        <div class="contact-block">
+          <p class="contact-label">HPC &amp; cloud allocations</p>
+          <p class="contact-value secondary">allocations.access-ci.org</p>
+        </div>
+      </div>
+
+      <div class="qr-col" aria-label="QR codes for cloudbank.org and nairrpilot.org">
+        <div class="qr-item">
+          <div class="qr-card">
+            <img src="../../general_assets/qr-codes/qrcode_www.cloudbank.org.png" alt="QR code for cloudbank.org" class="qr-img">
+          </div>
+          <p class="qr-label">cloudbank.org</p>
+        </div>
+        <div class="qr-item">
+          <div class="qr-card">
+            <img src="../../general_assets/qr-codes/qrcode_nairrpilot.org.png" alt="QR code for nairrpilot.org" class="qr-img">
+          </div>
+          <p class="qr-label">nairrpilot.org</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <style>
+    section[data-slide="09-thank-you"] {
+      background: var(--cb-deep-navy);
+      flex-direction: column;
+      align-items: stretch;
+      justify-content: stretch;
+    }
+
+    section[data-slide="09-thank-you"] .cb2-logo {
+      position: absolute;
+      top: var(--space-4);
+      right: var(--space-6);
+      height: 144px;
+      object-fit: contain;
+      z-index: 5;
+      background: var(--cb-gray-10);
+      border-radius: var(--radius-md);
+      padding: var(--space-2);
+    }
+
+    section[data-slide="09-thank-you"] .slide-inner {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      padding: var(--space-8) var(--space-12) var(--space-8);
+      gap: var(--space-6);
+    }
+
+    section[data-slide="09-thank-you"] .slide-header {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-2);
+    }
+
+    section[data-slide="09-thank-you"] .eyebrow {
+      font-family: var(--font-display);
+      font-weight: var(--weight-normal);
+      font-size: clamp(1.5rem, 1.6vw, 1.5rem);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--cb-accent-amber);
+    }
+
+    section[data-slide="09-thank-you"] .closing-line {
+      font-family: var(--font-display);
+      font-weight: var(--weight-display);
+      font-size: clamp(1.75rem, 3.2vw, 2.75rem);
+      line-height: 1.15;
+      color: var(--cb-white);
+      letter-spacing: -0.01em;
+    }
+
+    section[data-slide="09-thank-you"] .amber-rule {
+      width: 64px;
+      height: 4px;
+      background: var(--cb-accent-amber);
+      border-radius: var(--radius-sm);
+    }
+
+    section[data-slide="09-thank-you"] .resources-grid {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--space-10);
+      border-top: 1px solid rgba(255,255,255,0.12);
+      padding-top: var(--space-6);
+      align-items: start;
+    }
+
+    section[data-slide="09-thank-you"] .contacts-col {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-5);
+    }
+
+    section[data-slide="09-thank-you"] .contact-block {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    section[data-slide="09-thank-you"] .contact-label {
+      font-family: var(--font-display);
+      font-weight: var(--weight-semi);
+      font-size: clamp(1rem, 1.2vw, 1.125rem);
+      color: var(--cb-gray-50);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    section[data-slide="09-thank-you"] .contact-value {
+      font-family: var(--font-display);
+      font-weight: var(--weight-bold);
+      font-size: clamp(1.5rem, 1.8vw, 1.625rem);
+      color: var(--cb-white);
+    }
+
+    section[data-slide="09-thank-you"] .contact-value.secondary {
+      font-weight: var(--weight-normal);
+      font-size: clamp(1.5rem, 1.6vw, 1.5rem);
+      color: var(--cb-mist);
+    }
+
+    section[data-slide="09-thank-you"] .qr-col {
+      display: flex;
+      flex-direction: row;
+      gap: var(--space-8);
+      align-items: flex-start;
+    }
+
+    section[data-slide="09-thank-you"] .qr-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: var(--space-2);
+    }
+
+    section[data-slide="09-thank-you"] .qr-card {
+      background: var(--cb-white);
+      border-radius: var(--radius-lg);
+      padding: var(--space-2);
+      display: inline-flex;
+    }
+
+    section[data-slide="09-thank-you"] .qr-img {
+      width: 160px;
+      height: 160px;
+      display: block;
+    }
+
+    section[data-slide="09-thank-you"] .qr-label {
+      font-family: var(--font-body);
+      font-weight: var(--weight-normal);
+      font-size: clamp(1rem, 1.2vw, 1.125rem);
+      color: var(--cb-mist);
+      text-align: center;
+    }
+  </style>
+</section>

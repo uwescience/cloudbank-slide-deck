@@ -1,0 +1,117 @@
+<section data-slide="03-researcher-pain-points"
+         aria-label="Slide 3: Researcher Pain Points"
+         class="slide">
+
+  <div class="accent-bar-top"></div>
+
+  <div class="slide-inner">
+    <header class="slide-header">
+      <p class="eyebrow">The friction</p>
+      <h1 class="headline">Things We Have Heard From Researchers Over The Years</h1>
+    </header>
+
+    <div class="quote-panel" role="list">
+
+      <div class="quote-card" role="listitem">
+        <p class="quote-mark" aria-hidden="true">&ldquo;</p>
+        <p class="quote-text">My training run works on my laptop but takes 40 hours. How do I move it to something faster without rewriting everything?</p>
+      </div>
+
+      <div class="quote-card" role="listitem">
+        <p class="quote-mark" aria-hidden="true">&ldquo;</p>
+        <p class="quote-text">Setting up my first experiment in the cloud took forever, and it was different for every platform I tried.</p>
+      </div>
+
+      <div class="quote-card" role="listitem">
+        <p class="quote-mark" aria-hidden="true">&ldquo;</p>
+        <p class="quote-text">I got a $12K bill last month and I still don't understand why.</p>
+      </div>
+
+    </div>
+  </div>
+
+  <style>
+    section[data-slide="03-researcher-pain-points"] {
+      background: var(--cb-deep-navy);
+      flex-direction: column;
+      align-items: stretch;
+      justify-content: stretch;
+    }
+
+    section[data-slide="03-researcher-pain-points"] .slide-inner {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      padding: var(--space-8) var(--space-12) var(--space-8);
+      gap: var(--space-6);
+    }
+
+    section[data-slide="03-researcher-pain-points"] .slide-header {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-1);
+    }
+
+    section[data-slide="03-researcher-pain-points"] .eyebrow {
+      font-family: var(--font-display);
+      font-weight: var(--weight-semi);
+      font-size: clamp(1.5rem, 1.6vw, 1.5rem);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--cb-accent-amber);
+    }
+
+    section[data-slide="03-researcher-pain-points"] .headline {
+      font-family: var(--font-display);
+      font-weight: var(--weight-bold);
+      font-size: clamp(1.5rem, 2.6vw, 2.25rem);
+      line-height: 1.15;
+      color: var(--cb-white);
+      letter-spacing: -0.01em;
+    }
+
+    section[data-slide="03-researcher-pain-points"] .quote-panel {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: var(--space-6);
+      align-items: start;
+    }
+
+    section[data-slide="03-researcher-pain-points"] .quote-card {
+      background: rgba(255,255,255,0.05);
+      border-radius: var(--radius-lg);
+      border-top: 3px solid var(--cb-accent-amber);
+      padding: var(--space-5);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-2);
+      height: 45vh;
+    }
+
+    section[data-slide="03-researcher-pain-points"] .quote-mark {
+      font-family: var(--font-display);
+      font-weight: var(--weight-display);
+      font-size: clamp(2.5rem, 4vw, 3.5rem);
+      color: var(--cb-accent-amber);
+      line-height: 0.8;
+    }
+
+    section[data-slide="03-researcher-pain-points"] .quote-text {
+      font-family: var(--font-body);
+      font-weight: var(--weight-light);
+      font-size: clamp(1.5rem, 1.7vw, 1.5rem);
+      color: var(--cb-white);
+      line-height: 1.5;
+      flex: 1;
+      font-style: italic;
+    }
+
+    section[data-slide="03-researcher-pain-points"] .quote-attr {
+      font-family: var(--font-body);
+      font-weight: var(--weight-normal);
+      font-size: clamp(1rem, 1.2vw, 1.125rem);
+      color: var(--cb-gray-50);
+      margin-top: auto;
+    }
+  </style>
+</section>

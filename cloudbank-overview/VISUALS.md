@@ -16,7 +16,7 @@ Companion file to SLIDES.md. This file governs the **second pass** of the two-pa
 Describe the visual language for all icons and diagrammatic accents in the deck. Example:
 
 - **Line weight:** thin, uniform. No filled shapes.
-- **Color:** gold accent on transparent or neutral background.
+- **Color:** navy accent on transparent or neutral background.
 - **Level of abstraction:** geometric and minimal. No literal pictograms.
 - **Scale:** small. Visual accents, not focal elements. Typography remains primary.
 
@@ -24,7 +24,7 @@ Describe the visual language for all icons and diagrammatic accents in the deck.
 
 Describe the photographic treatment for the deck. Example:
 
-- **Source:** [describe your photo source]
+- **Source:** /home/arendta/git/cloudbank/cloudbank-slide-deck/general_assets/images
 - **Composition preference:** wide-frame moments showing relational context over tight portraits.
 - **Treatment:** consistent color grading across the deck.
 - **Rule:** one photograph per slide maximum.
@@ -34,7 +34,7 @@ Describe the photographic treatment for the deck. Example:
 # Per-slide additions
 
 ## 01-title
-No additions.
+Add cloudbank2 logo.png, escience-logo.png, NSF_Official_logo_Med_Res_600ppi_rectangle.png and W-Logo_purple_RGB.png along bottom of the slide.
 
 ## 02-example
 No additions.
