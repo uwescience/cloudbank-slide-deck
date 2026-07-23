@@ -74,7 +74,12 @@ Table of ACCESS tiers:
 Plus: NAIRR allocations are direct resource awards, not credits — can be much larger for AI work, including grand-challenge Azure partnerships up to $3.5M.
 Credit mechanics: issued in two halves; second half after a progress report.
 
-## 07-story
+## 07-how-to-apply
+Title: Application Process: less than 1 week from application to account
+
+Leave space below for a large conceptual graphic to be added via the second pass content-with-visuals.
+
+## 08-story
 S04 — the Denolle earthquake detection story. Home team, technically matched to this audience, honest about the learning curve.
 - Project: Marine Denolle, Scott Henderson, Zoe Krauss, Yiyu Ni (UW Earth & Space Sciences) — Scott is part of the AI in Practice organizing team
 - The work: cloud-based pipeline for automated earthquake detection using PhaseNet (a deep neural network for seismic phase picking) and template matching
@@ -84,7 +89,7 @@ S04 — the Denolle earthquake detection story. Home team, technically matched t
 - Origin: UW eScience Winter 2022 Incubator — the same institute hosting this week
 - Day 3 connection: Azure Container Instances + Batch is the same cloud-agnostic pattern the SkyPilot tutorial will teach this week
 
-## 08-learning-and-support
+## 09-learning-and-support
 T13 — support resources, tuned for an intermediate audience. Lead with Cloud Clinics and Catalog; de-emphasize Cloud 101.
 - Monthly Cloud Clinics — topical sessions with recorded talk and live Q&A, posted to YouTube
 - Monthly Drop-In Office Hours — Zoom, since December 2024, supported by SDSC and UW teams
@@ -94,7 +99,7 @@ T13 — support resources, tuned for an intermediate audience. Lead with Cloud C
 - Coming soon: AI-assisted search paired with the Learning Resources library
 - Direct help: help@cloudbank.org
 
-## 09-thank-you
+## 10-thank-you
 T15 — the close. Short. An invitation, not a signoff.
 - Reach out with proposal drafts, billing questions, or "not sure yet what I need" — no bad time to ask
 - CloudBank Help Desk: help@cloudbank.org

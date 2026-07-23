@@ -51,13 +51,16 @@ No additions.
 ## 06-allocation-tiers
 No additions.
 
-## 07-story
+## 07-how-to-apply
+Add access-pathways.png and have it occupy all of the slide, but with enough space for the existing title. Source: \home\arendta\git\cloudbank\cloudbank-slide-deck\general_assets\images
+
+## 08-story
 add the earthquake image on the right of the slide, source: \home\arendta\git\cloudbank\cloudbank-slide-deck\cloudbank-aip\assets
 
-## 08-learning-and-support
+## 09-learning-and-support
 No additions.
 
-## 09-thank-you
+## 10-thank-you
 - fill in the qr-codes. Source: \home\arendta\git\cloudbank\cloudbank-slide-deck\general_assets\qr-codes
 
 - add the cloudbank2 logo to the upper right, source: \home\arendta\git\cloudbank\cloudbank-slide-deck\general_assets\images
